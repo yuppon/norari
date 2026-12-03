@@ -136,18 +136,17 @@ h3 { font-size: clamp(1.2rem, 2.05vw, 1.6rem); }
   min-height: 2.75rem;
   padding: .25rem .45rem;
   transform: translateX(-50%);
-  border: 1px solid #fff6;
-  background: #08090bc4;
   color: white;
   font-family: var(--latin);
   font-size: .75rem;
-  font-weight: 650;
-  letter-spacing: .15em;
+  font-weight: 400;
+  letter-spacing: .26em;
   line-height: 1.2;
   text-decoration: none;
+  filter: drop-shadow(0 1px 2px #1c271a99);
 }
 
-.hero-scroll:hover, .hero-scroll:focus-visible { border-color: var(--accent); color: var(--accent); }
+.hero-scroll:hover, .hero-scroll:focus-visible { color: var(--accent); }
 
 .statement, .project-lead, .contact-layout {
   display: grid;
@@ -165,9 +164,17 @@ h3 { font-size: clamp(1.2rem, 2.05vw, 1.6rem); }
 .statement-copy p + p { margin-top: 1.05rem; }
 .project { background: var(--surface); }
 .project-lead { align-items: end; }
-.project-heading { display: flex; align-items: center; gap: clamp(.55rem, 1.35vw, 1.15rem); }
-.project-number { color: var(--accent); font-family: var(--latin); font-size: clamp(1rem, 1.8vw, 1.45rem); letter-spacing: .02em; }
-.project-logo { width: clamp(11rem, 26vw, 22rem); min-width: 0; }
+.item-index {
+  display: block;
+  margin-bottom: .6rem;
+  color: var(--accent);
+  font-family: var(--latin);
+  font-size: .875rem;
+  font-weight: 600;
+  letter-spacing: .07em;
+}
+#kakashi-title .item-index { font-size: 1.125rem; }
+.project-logo { width: clamp(11rem, 26vw, 22rem); }
 .project-description { max-width: 30rem; }
 .project-tagline {
   margin-top: 1.45rem;
@@ -177,8 +184,14 @@ h3 { font-size: clamp(1.2rem, 2.05vw, 1.6rem); }
   line-height: 1.32;
 }
 
-.project-tools, .wanted-grid {
+.project-tools, .field-grid, .wanted-grid {
   display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tools, .wanted-grid {
   gap: clamp(1rem, 3vw, 2.375rem);
 }
 
@@ -196,7 +209,6 @@ h3 { font-size: clamp(1.2rem, 2.05vw, 1.6rem); }
 .tool-copy p { margin-top: .45rem; }
 
 .field-grid {
-  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.35rem, 4.3vw, 3.75rem);
 }
@@ -209,14 +221,16 @@ h3 { font-size: clamp(1.2rem, 2.05vw, 1.6rem); }
 .link-context { white-space: nowrap; font-size: .875rem; font-weight: 400; }
 
 .wanted { background: var(--surface); }
+.wanted-heading > span { display: block; }
 .wanted-lead { font-size: clamp(2rem, 4vw, 3.65rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.26; }
 .wanted-intro { max-width: 39rem; margin-block: .85rem 1.85rem; }
 .wanted-card { display: grid; grid-template-rows: auto 1fr; border-top: 1px solid var(--line); padding-top: .85rem; }
 .wanted-card > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .wanted-copy { display: flex; flex-direction: column; gap: .75rem; padding-top: 1.1rem; }
-.wanted-partners { margin-top: auto; padding-top: .45rem; color: var(--muted); }
-.wanted-partners strong { display: block; color: var(--accent); font-size: .875rem; }
-.wanted .text-link { margin-top: 2rem; }
+.wanted-partners { margin: auto 0 0; padding-top: .45rem; color: var(--muted); }
+.wanted-partners dt { color: var(--accent); font-size: .875rem; font-weight: 700; }
+.wanted-partners dd { margin: 0; }
+.project-tools + .text-link, .field-grid + .text-link, .wanted-grid + .text-link { margin-top: 2rem; }
 
 .contact { border-top: 1px solid var(--line); }
 .contact-layout > div:first-child { max-width: 28rem; }
