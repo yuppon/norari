@@ -14,46 +14,48 @@
   <meta property="og:image" content="https://yuppon.github.io/norari/assets/norari-town.jpg">
   <meta property="og:image:alt" content="屋上の菜園やベランダの緑が暮らしに溶け込む、norari が思い描く街">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=2">
   <script src="./contact.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へ</a>
   <header class="site-header">
     <nav class="site-nav" aria-label="サイト内メニュー">
-      <a href="#kakashi">KAKASHI PLUS</a>
-      <a href="#field-notes">フィールドノート</a>
-      <a class="nav-contact" href="#contact">お問い合わせ</a>
+      <a href="#products" lang="en">Products</a>
+      <a href="#field-notes" lang="en">Field Notes</a>
+      <a href="#wanted" lang="en">Wanted</a>
+      <a class="nav-contact" href="#contact" lang="en">Contact</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero" aria-label="norari">
       <picture class="hero-picture">
-        <source media="(max-width: 640px)" srcset="./assets/norari-town-mobile.jpg" width="704" height="864">
-        <img src="./assets/norari-town.jpg" width="1920" height="1080" alt="ビルの屋上で野菜を育て、ベランダで水をやり、親子で鳥を眺める。緑が暮らしに溶け込む街のイメージ。" fetchpriority="high">
+        <source type="image/webp" srcset="./assets/norari-town-960.webp 960w, ./assets/norari-town-wide.webp 1922w" sizes="100vw">
+        <img src="./assets/norari-town.jpg" width="1922" height="1080" alt="ビルの屋上で野菜を育て、ベランダで水をやり、親子で鳥を眺める。緑が暮らしに溶け込む街のイメージ。" fetchpriority="high">
       </picture>
-      <img class="hero-logo" src="./assets/norari-white.png" width="281" height="84" alt="のらりくらりと、耕そう。norari">
+      <img class="hero-logo" src="./assets/norari-white.svg" alt="のらりくらりと、耕そう。norari">
     </section>
 
-    <section class="statement layout" aria-labelledby="statement-title">
+    <section id="concept" class="statement layout" aria-labelledby="statement-title">
       <div>
-        <p class="section-label" lang="en">About norari</p>
+        <p class="section-label" lang="en">Concept</p>
         <h1 id="statement-title">都市と自然の<br>あわいをつくる。</h1>
       </div>
       <div class="statement-copy">
         <p>植えた苗のことが、家に帰ってからも少し気になる。朝の畑に、シカが来ていたことを知る。そんな小さな発見から、次に畑へ行く理由がひとつ増える。</p>
         <p>norari は、街に暮らしながら、育てることや身近な自然に関わりつづける方法を、道具をつくり、現地で試しながら探るチームです。</p>
-        <a href="#kakashi" class="text-link">KAKASHI PLUSを見る</a>
+        <a href="#products" class="text-link">PRODUCTSをみる</a>
       </div>
     </section>
 
-    <section id="kakashi" class="project section-pad" aria-labelledby="project-title">
+    <section id="products" class="project section-pad" aria-labelledby="products-title">
       <div class="layout">
-        <div class="project-lead">
+        <h2 id="products-title" class="section-label" lang="en">Products</h2>
+        <div id="kakashi" class="project-lead">
           <div class="project-copy">
-            <img class="project-logo" src="./assets/kakashi-plus.png" width="937" height="118" alt="KAKASHI PLUS" loading="lazy">
-            <h2 id="project-title">見守ることから、<br>はじまるつながり。</h2>
+            <h3><img class="project-logo" src="./assets/kakashi-plus.svg" width="312" height="39" alt="KAKASHI PLUS" loading="lazy"></h3>
+            <p class="project-tagline">見守ることから、<br>はじまるつながり。</p>
             <p>作物の成長も、畑を横切るシカも。KAKASHI PLUS は、地域の自然を見守る現代のかかしです。畑のそばで撮った写真や、センサーで測った気温・土壌水分を、離れた場所に届けます。</p>
           </div>
           <figure class="device-photo">
@@ -68,8 +70,7 @@
               <img src="./assets/advice-dashboard.jpg" width="1330" height="840" alt="気温・地温・土壌水分などをグラフで確認できるアプリの画面" loading="lazy">
             </div>
             <div class="tool-copy">
-              <p class="section-label" lang="en">APP</p>
-              <h3>畑の変化を見る</h3>
+              <h4 lang="en">KAKASHI APP</h4>
               <p>定点写真を見比べ、気温や土壌水分の変化を振り返れます。</p>
             </div>
           </article>
@@ -78,8 +79,7 @@
               <img src="./assets/inari.jpg" width="500" height="500" alt="畑の様子を話してくれる小さな会話ロボット、INARI" loading="lazy">
             </div>
             <div class="tool-copy">
-              <p class="section-label" lang="en">INARI</p>
-              <h3>手入れを相談する</h3>
+              <h4 lang="en">INARI</h4>
               <p>「植えた苗、元気？」と聞くと、畑の記録をもとに次に確かめたいことを教えてくれます。</p>
             </div>
           </article>
@@ -88,8 +88,7 @@
               <img src="./assets/wildlife-overview.webp" width="1402" height="530" alt="シカの写真と観察記録が並ぶKAKASHI MAPのどうぶつ図鑑" loading="lazy">
             </div>
             <div class="tool-copy">
-              <p class="section-label" lang="en">MAP</p>
-              <h3>訪れた動物をたどる</h3>
+              <h4 lang="en">KAKASHI MAP</h4>
               <p>カメラに写った動物の写真を、撮影時刻やAIが示した種の候補と一緒に振り返れます。</p>
             </div>
           </article>
@@ -99,39 +98,62 @@
 
     <section id="field-notes" class="field section-pad" aria-labelledby="field-title">
       <div class="layout">
-        <div class="field-intro">
-          <div>
-            <p class="section-label" lang="en">Field Notes</p>
-            <h2 id="field-title"><span>標津町で</span><span>試したこと。</span></h2>
-          </div>
-          <p>北海道・標津町のクリ畑に KAKASHI を立て、気温や土壌水分、畑の写真を離れた場所から確認しました。カメラに写ったシカの写真は、どうぶつ図鑑の一ページになりました。</p>
+        <h2 id="field-title" class="section-label" lang="en">Field Notes</h2>
+        <div class="field-grid">
+          <article class="field-case">
+            <img src="./assets/field-shibetsu.webp" width="1260" height="840" alt="北海道・標津町のクリ畑に立つ、太陽光パネル付きのKAKASHI" loading="lazy">
+            <div class="field-copy">
+              <p class="field-region">北海道</p>
+              <h3>標津町</h3>
+              <p>クリ畑に KAKASHI を立て、気温や土壌水分、畑の写真を離れた場所から確認しました。カメラに写ったシカの写真は、どうぶつ図鑑の一ページになりました。</p>
+              <a href="https://youtu.be/LVsIp2GGgIs" class="text-link">標津町の実証映像を見る<span class="link-context">（YouTube）</span></a>
+            </div>
+          </article>
+          <article class="field-case">
+            <img src="./assets/field-musashikoyama.webp" width="1260" height="840" alt="東京・武蔵小山の菜園で、野菜のそばに設置したKAKASHI" loading="lazy">
+            <div class="field-copy">
+              <p class="field-region">東京</p>
+              <h3>武蔵小山</h3>
+              <p>街なかの菜園に KAKASHI を試験設置しました。気象と土壌のセンサーで計測し、記録が画面に届くことを確認しました。</p>
+            </div>
+          </article>
         </div>
-        <div class="field-photos">
-          <figure>
-            <img src="./assets/shibetsu.jpg" width="1680" height="827" alt="霜が降りた標津町の畑に立つKAKASHIの観測機" loading="lazy">
-            <figcaption>標津町で試した見守り機器</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/wildlife-detection.webp" width="1600" height="900" alt="定点カメラの写真。画像解析でシカが写った箇所に枠が付いている。" loading="lazy">
-            <figcaption>カメラの記録から見つかったシカ</figcaption>
-          </figure>
-        </div>
-        <a href="https://youtu.be/LVsIp2GGgIs" class="text-link">標津町の実証映像を見る<span class="link-context">（YouTube）</span></a>
       </div>
     </section>
 
-    <section class="team section-pad" aria-labelledby="team-title">
-      <div class="layout team-layout">
-        <figure>
-          <img src="./assets/setup.jpg" width="1100" height="694" alt="標津町の畑でKAKASHIを設置し、手を動かして調整するnorariのメンバー" loading="lazy">
-          <figcaption>畑で観測機を調整する norari メンバー</figcaption>
-        </figure>
-        <div class="team-copy">
-          <p class="section-label" lang="en">What’s next</p>
-          <h2 id="team-title">次は、街の小さな<br>菜園でも。</h2>
-          <p>屋上菜園や学校菜園で、離れている日も同じ場所の変化を見て、次に来る人へ手入れを引き継げるか。身近な場所で、一つずつ試していきたいと考えています。</p>
-          <a href="#contact" class="text-link">一緒に試すことを相談する</a>
+    <section id="wanted" class="wanted section-pad" aria-labelledby="wanted-title">
+      <div class="layout">
+        <h2 id="wanted-title" class="section-label" lang="en">Wanted</h2>
+        <p class="wanted-lead">一緒に試したいこと。</p>
+        <p class="wanted-intro">KAKASHI PLUS を使って、これから試したい3つのアイデアです。実際の場所で、一緒に考え、試してくださる方を探しています。</p>
+
+        <div class="wanted-grid">
+          <article class="wanted-card">
+            <img src="./assets/wanted-urban-growing.webp" width="840" height="473" alt="屋上菜園で野菜の様子を見たり、水をやったりする人たちのイメージ" loading="lazy">
+            <div class="wanted-copy">
+              <h3>まちの小さな緑を、<br>みんなで見守る。</h3>
+              <p>屋上や中庭の野菜を定点撮影し、育ち方を離れた場所から見守る。写真や土壌水分の記録を見て、次に来る人へ水やりや手入れを引き継げるか試したいです。</p>
+              <p class="wanted-partners"><strong>ご一緒したい方</strong>屋上菜園や中庭を育てたい企業の担当者、施設・集合住宅の運営者</p>
+            </div>
+          </article>
+          <article class="wanted-card">
+            <img src="./assets/wanted-ecology.webp" width="840" height="473" alt="庭園で、カメラが記録した鳥の写真を親子が見るイメージ" loading="lazy">
+            <div class="wanted-copy">
+              <h3>緑地を訪れる<br>生きものを観察する。</h3>
+              <p>カメラに写った生きものを、撮影した時刻と場所からたどる。実際の写真を、植栽の手入れや、来園者・子どもたちの自然観察に生かしたいです。</p>
+              <p class="wanted-partners"><strong>ご一緒したい方</strong>公園・庭園の運営者、企業の緑地や環境活動の担当者</p>
+            </div>
+          </article>
+          <article class="wanted-card">
+            <img src="./assets/wanted-wildlife.webp" width="840" height="473" alt="森に面した畑で、シカと人との距離の取り方を考えるイメージ" loading="lazy">
+            <div class="wanted-copy">
+              <h3>野生動物と畑の<br>距離を考える。</h3>
+              <p>シカなどが畑に現れる場所や時間帯を記録し、見回りに生かす。ドローンなども候補に、動物を傷つけずに畑から遠ざける方法を検討したいです。</p>
+              <p class="wanted-partners"><strong>ご一緒したい方</strong>食害に悩む農家、自治体・JAの鳥獣対策担当者</p>
+            </div>
+          </article>
         </div>
+        <a href="#contact" class="text-link">一緒に試すことを相談する</a>
       </div>
     </section>
 
@@ -164,7 +186,7 @@
   <footer class="site-footer">
     <div class="layout footer-layout">
       <a class="footer-brand" href="#top" aria-label="norari、ページの先頭へ">
-        <img src="./assets/norari-white.png" width="281" height="84" alt="" loading="lazy">
+        <img src="./assets/norari-white.svg" alt="" loading="lazy">
       </a>
       <small>© norari</small>
       <a href="#top">ページの先頭へ</a>
