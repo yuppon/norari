@@ -14,8 +14,9 @@
   <meta property="og:image" content="https://yuppon.github.io/norari/assets/norari-town.jpg">
   <meta property="og:image:alt" content="屋上の菜園やベランダの緑が暮らしに溶け込む、norari が思い描く街">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./styles.css?v=2">
+  <link rel="stylesheet" href="./styles.css?v=3">
   <script src="./contact.js" defer></script>
+  <script src="./scroll.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へ</a>
@@ -35,12 +36,18 @@
         <img src="./assets/norari-town.jpg" width="1922" height="1080" alt="ビルの屋上で野菜を育て、ベランダで水をやり、親子で鳥を眺める。緑が暮らしに溶け込む街のイメージ。" fetchpriority="high">
       </picture>
       <img class="hero-logo" src="./assets/norari-white.svg" alt="のらりくらりと、耕そう。norari">
+      <a class="hero-scroll" href="#concept" aria-label="SCROLL、コンセプトへ">
+        <span lang="en">SCROLL</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+          <path d="M8 2v11m-4-4 4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
     </section>
 
     <section id="concept" class="statement layout" aria-labelledby="statement-title">
       <div>
         <p class="section-label" lang="en">Concept</p>
-        <h1 id="statement-title">都市と自然の<br>あわいをつくる。</h1>
+        <h1 id="statement-title" tabindex="-1">都市と自然の<br>あわいをつくる。</h1>
       </div>
       <div class="statement-copy">
         <p>植えた苗のことが、家に帰ってからも少し気になる。朝の畑に、シカが来ていたことを知る。そんな小さな発見から、次に畑へ行く理由がひとつ増える。</p>
@@ -54,17 +61,25 @@
         <h2 id="products-title" class="section-label" lang="en">Products</h2>
         <div id="kakashi" class="project-lead">
           <div class="project-copy">
-            <h3><img class="project-logo" src="./assets/kakashi-plus.svg" width="312" height="39" alt="KAKASHI PLUS" loading="lazy"></h3>
+            <h3 class="project-heading" lang="en">
+              <span class="project-number">#1</span>
+              <img class="project-logo" src="./assets/kakashi-plus.svg" width="312" height="39" alt="KAKASHI PLUS" loading="lazy">
+            </h3>
             <p class="project-tagline">見守ることから、<br>はじまるつながり。</p>
-            <p>作物の成長も、畑を横切るシカも。KAKASHI PLUS は、地域の自然を見守る現代のかかしです。畑のそばで撮った写真や、センサーで測った気温・土壌水分を、離れた場所に届けます。</p>
           </div>
-          <figure class="device-photo">
-            <img src="./assets/field-unit.jpg" width="830" height="463" alt="三脚に立つ、太陽光パネルとカメラを備えたKAKASHIの試作機" loading="lazy">
-            <figcaption>KAKASHIの試作機</figcaption>
-          </figure>
+          <p class="project-description">作物の成長も、畑を横切るシカも。KAKASHI PLUS は、地域の自然を見守る現代のかかしです。畑のそばで撮った写真や、センサーで測った気温・土壌水分を、離れた場所に届けます。</p>
         </div>
 
         <div class="project-tools">
+          <article class="tool-card">
+            <div class="tool-media tool-media-hardware">
+              <img src="./assets/field-unit.jpg" width="830" height="463" alt="三脚に立つ、太陽光パネルとカメラを備えたKAKASHIの試作機" loading="lazy">
+            </div>
+            <div class="tool-copy">
+              <h4 lang="en">KAKASHI</h4>
+              <p>畑や緑地に立てる観測機です。定点カメラで日々の変化を撮り、センサーで気温や土壌水分を記録します。</p>
+            </div>
+          </article>
           <article class="tool-card">
             <div class="tool-media tool-media-app">
               <img src="./assets/advice-dashboard.jpg" width="1330" height="840" alt="気温・地温・土壌水分などをグラフで確認できるアプリの画面" loading="lazy">
